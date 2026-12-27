@@ -1,6 +1,8 @@
 # VibeLang Zig pilot for zevm-1
 
-The [manifest](../vibelang-zig.json) describes 1 regions on [the baseline](https://github.com/smithersai/zevm-1/tree/014f3f2b8dba45a983853af303bc52620fcfb111). Each declaration expands into the existing Zig at the specified lines. This is an opt-in experiment. The ordinary build still uses the tracked Zig directly.
+The [manifest](../vibelang-zig.json) describes one region on [the baseline](https://github.com/smithersai/zevm-1/tree/014f3f2b8dba45a983853af303bc52620fcfb111). Each declaration expands into the existing Zig at the specified lines. This is an opt-in experiment. The ordinary build still uses the tracked Zig directly.
+
+The first declaration in [override.vzig](override.vzig) is `override homestead_block`. Its layout and field checks come from the form in the manifest.
 
 ## Reproduce
 
