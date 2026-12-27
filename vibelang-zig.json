@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "forms": {
+    "override": {
+      "fields": {
+        "name": "id"
+      },
+      "key": "name",
+      "emit": "    if (overrides.$name) |value| config.$name = value;\n"
+    }
+  },
+  "regions": [
+    {
+      "source": "vibelang-zig/override.vzig",
+      "file": "src/config.zig",
+      "form": "override",
+      "start": 446,
+      "lines": 19
+    }
+  ]
+}
